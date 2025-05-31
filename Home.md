@@ -32,8 +32,7 @@ Seu navegador não suporta áudio HTML5.
 Textos
 aaaammdd.html
 
-```
-<!doctype html>
+```<!doctype html>
 <html lang="pt-BR">
   
   <head>
@@ -204,5 +203,4 @@ aaaammdd.html
   });
 </script>
   </body>
-</html>
-```
+</html>```
