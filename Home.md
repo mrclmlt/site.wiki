@@ -1,6 +1,6 @@
 od.html
 
-<!-- começo -->  
+´´´<!-- começo -->  
 <meta property="og:title" content="Oração no dia 31 de maio">  
 <meta property="og:description" content="Salmo 144/145, PP 15 e Fl 2,5-11">  
 <meta property="og:image" content="https://www.mrclmlt.com.br/od.jpg">  
@@ -27,4 +27,4 @@ Seu navegador não suporta áudio HTML5.
 
 <p><sup>1 <a href="https://www.vatican.va/content/paul-vi/pt/encyclicals/documents/hf_p-vi_enc_26031967_populorum.html" target="\_blank">Carta encíclica Populorum Progressio, de Paulo VI</a>, 15 (com algumas modificações). Na Liturgia das Horas este salmo aparece dividido em dois, mas aqui ele vai inteiro, e o cântico começa no versículo 6.</sup></p>
 
-<!-- oração do dia fim -->
+<!-- oração do dia fim -->´´´
