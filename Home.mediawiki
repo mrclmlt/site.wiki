@@ -1,4 +1,11 @@
 od.html
+02/06
+III segunda-feira
+Salmo 8, Populorum progressio 16 e 17, cântico em Efésios 1,3-10.
+Populorum progressio 16-17: Desenvolver-se é um dever pessoal e comunitário
+
+O crescimento pessoal não é opcional, pois o ser humano, como criatura espiritual, deve orientar sua vida para Deus. Esse desenvolvimento harmonioso, exigido pela natureza e aperfeiçoado pelo esforço pessoal, é chamado a transcender-se pela união da pessoa à Cristo, o que permite a ela alcançar um humanismo transcendente e em sua máxima plenitude.
+Mas esse crescimento não é apenas pessoal, e sim comunitário: todas as pessoas são chamadas a essa plenitude. A humanidade avança na história como vagas na enchente da maré, herdando o passado e construindo o futuro. Por isto, temos obrigações de solidariedade para com as gerações presentes, para com as gerações passadas e para com as gerações futuras, o que tanto é um fato quanto é um dever moral.
 
 <pre>
 <!-- começo -->  
@@ -26,7 +33,7 @@ Seu navegador não suporta áudio HTML5.
 </audio>  
 <div style="text-align: center;"><sup style="margin-top: 0;"><em>Este áudio, que está no Github, também está no <a href="https://mega.nz/folder/7dEREAYA#XgtNu4FZ4S62g0ijwpDxfQ">drive do Mega.nz</a>.</em></sup></div>
 
-<p><sup>1 <a href="https://www.vatican.va/content/paul-vi/pt/encyclicals/documents/hf_p-vi_enc_26031967_populorum.html" target="\_blank">Carta encíclica Populorum Progressio, de Paulo VI</a>, 15 (com algumas modificações). Na Liturgia das Horas este salmo aparece dividido em dois, mas aqui ele vai inteiro, e o cântico começa no versículo 6.</sup></p>
+<p><sup>1 <a href="https://www.vatican.va/content/paul-vi/pt/encyclicals/documents/hf_p-vi_enc_26031967_populorum.html" target="_blank">Carta encíclica Populorum Progressio, de Paulo VI</a>, 16 e 17 (resumido).</sup></p>
 
 <!-- oração do dia fim -->
 </pre>
