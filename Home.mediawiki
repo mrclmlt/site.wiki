@@ -25,7 +25,7 @@ Mas esse crescimento não é apenas pessoal, e sim comunitário: todas as pessoa
 <!-- oração do dia começo -->
 
 <h1 style="margin-bottom: 0px;">Oração no dia 02 de junho<sup><a href="#cap4">*</a></sup></h1>  
-<p style="margin-top: 0;"><sup>Sétima semana do Tempo Pascal<!-- dias 3 e 5 de junho - <a href="https://www.liturgia.pt/martirologio/" target="_blank">festa da Visitação de N. Srª</a>--></sup></p>
+<p style="margin-top: 0;"><sup>Sétima semana do Tempo Pascal<!-- dias 3 e 5 de junho: memória obrigatória; 8 de junho: Pentecostes; 9 de junho: Bem-aventurada Virgem Maria, Mãe da Igreja; 10 de junho: décima semana do TC - <a href="https://www.liturgia.pt/martirologio/" target="_blank">festa da Visitação de N. Srª</a>--></sup></p>
 
 <h2>Salmo 8, Populorum progressio 16 e 17, cântico em Efésios 1,3-10<sup>¹</sup></h2>  
 <audio controls style="width: 100%">  
