@@ -1,12 +1,10 @@
 od.html 
 
-III ter:
- 
-Salmo 90/91, Populorum Progressio 18 e cântico em Apocalipse 4,11;5,9-10.12 
+04/06 III qua: Salmo 103/104,1-34 (este salmo não aparece na Liturgia das Horas) Populorum Progressio 19 cântico em (cf.) Cl 1,12-20 
 
-Populorum Progressio, 18: Escala de valores
+Populorum Progressio, 19: Crescimento ambivalente
 
-O crescimento pessoal e comunitário fica comprometido quando se altera a verdadeira escala dos valores. O desejo do necessário é legítimo e o trabalho para alcançar isto é um dever, pois "se alguém não quer trabalhar, que também não coma". Mas a aquisição dos bens temporais pode levar à cobiça, ao desejo de ter sempre mais e à tentação de aumentar o poder. A avareza pessoal, familiar e nacional pode afetar tanto os mais desprovidos como os mais ricos e suscitar em uns e outros um materialismo que sufoca o espírito.
+1. Tanto para os povos como para as pessoas, possuir mais não é o fim último. Qualquer crescimento é ambivalente. Embora necessário para permitir ao homem ser mais homem, torna-o contudo prisioneiro no momento em que se transforma no bem supremo que impede de ver mais além. Então os corações se endurecem e os espíritos fecham-se, os homens já não se reúnem pela amizade mas pelo interesse, que bem depressa os opõe e os desune. A busca exclusiva do ter, forma então um obstáculo ao crescimento do ser e opõe-se à sua verdadeira grandeza: tanto para as nações como para as pessoas, a avareza é a forma mais evidente do subdesenvolvimento moral.
 
 <pre>
 <!-- começo -->  
