@@ -2,7 +2,7 @@ od.html
 
 05/06 https://www.mrclmlt.com.br/od?aj III qui
 
-
+https://github.com/mrclmlt/site/wiki/05-a-20-de-junho
 
 <pre>
 <!-- começo -->  
@@ -21,7 +21,7 @@ od.html
 <!-- oração do dia começo -->
 
 <h1 style="margin-bottom: 0px;">Oração no dia 05 de junho<sup><a href="#cap4">*</a></sup></h1>  
-<p style="margin-top: 0;"><sup>Sétima semana do Tempo Pascal<!-- dia 5 de junho: memória obrigatória; 8 de junho: Pentecostes; 9 de junho: Bem-aventurada Virgem Maria, Mãe da Igreja; 10 de junho: décima semana do TC - <a href="https://www.liturgia.pt/martirologio/" target="_blank">Carlos Lwanga e doze companheiros, mártires</a>--></sup></p>
+<p style="margin-top: 0;"><sup>Sétima semana do Tempo Pascal<!-- dia 5 de junho: memória obrigatória; 8 de junho: Pentecostes; 9 de junho: Bem-aventurada Virgem Maria, Mãe da Igreja; 10 de junho: décima semana do TC--> - <a href="https://www.liturgia.pt/martirologio/" target="_blank">Bonifácio, bispo e mártir</a></sup></p>
 
 <h2>Salmo 126/127, Populorum Progressio 20 e cântico em Apocalipse 11,17-18; 12,10b-12a<sup>¹</sup></h2>  
 <audio controls style="width: 100%">  
@@ -33,5 +33,8 @@ Seu navegador não suporta áudio HTML5.
 <p><sup>1 <a href="https://www.vatican.va/content/paul-vi/pt/encyclicals/documents/hf_p-vi_enc_26031967_populorum.html" target="_blank">Carta encíclica Populorum Progressio, de Paulo VI</a>, 20 (com algumas adaptações).</sup></p>
 
 <!-- oração do dia fim -->
+Apagar depois de colar
 </pre>
+
+
 
