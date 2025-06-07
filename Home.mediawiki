@@ -1,6 +1,6 @@
 od.html 
 
-08/06 https://www.mrclmlt.com.br/od?am
+09/06 https://www.mrclmlt.com.br/od?am
 
 https://mia.nl.tab.digital/s/bTBj6rZnmYGE8jw
 
@@ -29,7 +29,7 @@ Populorum Progressio, 22: O destino universal dos bens
 <!-- oração do dia começo -->
 
 <h1 style="margin-bottom: 0px;"><!--Oração no dia -->08 de junho<sup><a href="#cap4">*</a></sup></h1>  
-<p style="margin-top: 0;"><sup>Oitavo Domingo do Tempo Pascal<!-- dia 8 de junho: Pentecostes; 9 de junho: Bem-aventurada Virgem Maria, Mãe da Igreja; 10 de junho: décima semana do TC - <a href="https://www.liturgia.pt/martirologio/" target="_blank">Bonifácio, bispo e mártir</a>--> - <a href="https://www.vaticannews.va/pt/igreja/news/2025-06/reflexao-solenidade-pentecostes.html" target="_blank">Pentecostes</a>.</sup></p>
+<p style="margin-top: 0;"><sup>Oitavo Domingo do Tempo Pascal<!-- dia 9 de junho: Bem-aventurada Virgem Maria, Mãe da Igreja; 10 de junho: décima semana do TC - <a href="https://www.liturgia.pt/martirologio/" target="_blank">Bonifácio, bispo e mártir</a>--> - <a href="https://www.vaticannews.va/pt/igreja/news/2025-06/reflexao-solenidade-pentecostes.html" target="_blank">Pentecostes</a>.</sup></p>
 
 <h2>Salmo 144/145, Populorum Progressio 22 e cântico em Fillpenses 2,5-11<sup>¹</sup></h2>  
 <audio controls style="width: 100%">  
