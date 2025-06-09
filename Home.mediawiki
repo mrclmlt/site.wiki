@@ -1,21 +1,21 @@
 od.html 
 
-09/06 https://www.mrclmlt.com.br/od?am
-
-https://github.com/mrclmlt/site/wiki/9-6
+10/06 https://www.mrclmlt.com.br/od?an
 
 https://github.com/mrclmlt/site/wiki/05-a-20-de-junho
 
-09/06 II Seg: Salmo 8, Populorum Progressio 23 e cântico em Efésios 1,3-10
+10/06 II Ter: 
 
-Populorum Progressio, 23: A propriedade
+Salmo 90/91, Populorum Progressio 24 e cântico em Apocalipse 4,11;5,9-10.12
 
-1. "Se alguém, gozando dos bens deste mundo, vir o seu irmão em necessidade e lhe fechar as entranhas, como permanece nele a caridade de Deus?". Sabe-se com que insistência os Padres da Igreja determinaram qual deve ser a atitude daqueles que possuem em relação aos que estão em necessidade: "não dás da tua fortuna, assim afirma santo Ambrósio, ao seres generoso para com o pobre, tu dás daquilo que lhe pertence. Porque aquilo que te atribuis a ti, foi dado em comum para uso de todos. A terra foi dada a todos e não apenas aos ricos". Quer dizer que a propriedade privada não constitui para ninguém um direito incondicional e absoluto. Ninguém tem direito de reservar para seu uso exclusivo aquilo que é supérfluo, quando a outros falta o necessário. Numa palavra, "o direito de propriedade nunca deve exercer-se em detrimento do bem comum, segundo a doutrina tradicional dos Padres da Igreja e dos grandes teólogos". Surgindo algum conflito "entre os direitos privados e adquiridos e as exigências comunitárias primordiais", é ao poder público que pertence "resolvê-lo, com a participação ativa das pessoas e dos grupos sociais".
+Populorum Progressio, 24: O uso dos rendimentos
+
+1. O bem comum às vezes exige a expropriação se certos domínios formam obstáculos à prosperidade coletiva, pelo fato da sua extensão, da sua exploração fraca ou nula, da miséria que daí resulta para as populações ou do prejuízo considerável causado aos interesses do país. Afirmando claramente, o Concílio também lembrou com a mesma clareza que o rendimento disponível não está entregue ao livre capricho humano, e que as especulações egoístas devem ser banidas. Assim, não é admissível que cidadãos com grandes rendimentos, provenientes da atividade e dos recursos nacionais, transfiram uma parte considerável para o estrangeiro, com proveito apenas pessoal, sem se importarem do mal evidente que com isso causam à pátria. 
 
 <pre>
 <!-- começo -->  
-<meta property="og:title" content="Oração no dia 09 de junho">  
-<meta property="og:description" content="Salmo 8, PP 23 e Ef 1,3-10">  
+<meta property="og:title" content="Oração no dia 10 de junho">  
+<meta property="og:description" content="Salmo 90/91, PP 24 e Ap 4,11;5,9-10.12">  
 <meta property="og:image" content="https://www.mrclmlt.com.br/od.jpg">  
 <meta property="og:image:secure_url" content="https://www.mrclmlt.com.br/od.jpg">  
 <meta property="og:image:alt" content="Duas páginas abertas de um livro, com textos em português. O texto parece ser de natureza religiosa, possivelmente um livro de orações ou uma bíblia. Há títulos e subtítulos em negrito, e o texto está formatado em parágrafos e versos. A página da esquerda contém trechos como «Meditação sobre a Palavra de Deus na Lei» e «Cântico da vitória após a passagem do Mar Vermelho». A página da direita contém trechos como «Sábado - Laudes» e «Louvor ao Deus misericordioso». Descrição fornecida por @altbot com uma leve edição minha.">  
@@ -28,17 +28,17 @@ Populorum Progressio, 23: A propriedade
 
 <!-- oração do dia começo -->
 
-<h1 style="margin-bottom: 0px;">Oração no dia 09 de junho<sup><a href="#cap4">*</a></sup></h1>  
-<p style="margin-top: 0;"><sup>Décima semana do Tempo Comum - <a href="https://www.a12.com/redacaoa12/formacao/virgem-maria-mae-da-igreja-presenca-fiel-desde-o-inicio-da-comunidade-crista" target="_blank">Bem-aventurada Virgem Maria, Mãe da Igreja</a>.</sup></p>
+<h1 style="margin-bottom: 0px;">Oração no dia 10 de junho<sup><a href="#cap4">*</a></sup></h1>  
+<p style="margin-top: 0;"><sup>Décima semana do Tempo Comum<!-- - <a href="https://www.a12.com/redacaoa12/formacao/virgem-maria-mae-da-igreja-presenca-fiel-desde-o-inicio-da-comunidade-crista" target="_blank">Bem-aventurada Virgem Maria, Mãe da Igreja</a>.--></sup></p>
 
-<h2>Salmo 8, Populorum Progressio 23 e cântico em Efésios 1,3-10<sup>¹</sup></h2>  
+<h2>Salmo 90/91, Populorum Progressio 24 e cântico em Apocalipse 4,11;5,9-10.12<sup>¹</sup></h2>  
 <audio controls style="width: 100%">  
-<source src="https://www.mrclmlt.com.br/09dejunho.mp3" type="audio/mpeg">  
+<source src="https://www.mrclmlt.com.br/10dejunho.mp3" type="audio/mpeg">  
 Seu navegador não suporta áudio HTML5.  
 </audio>  
 <div style="text-align: center;"><sup style="margin-top: 0;"><em>Este áudio, que está no Github, também está no <a href="https://mega.nz/folder/7dEREAYA#XgtNu4FZ4S62g0ijwpDxfQ">drive do Mega.nz</a>.</em></sup></div>
 
-<p><sup>1 <a href="https://www.vatican.va/content/paul-vi/pt/encyclicals/documents/hf_p-vi_enc_26031967_populorum.html" target="_blank">Carta encíclica Populorum Progressio, de Paulo VI</a>, 23 (com algumas adaptações).</sup></p>
+<p><sup>1 <a href="https://www.vatican.va/content/paul-vi/pt/encyclicals/documents/hf_p-vi_enc_26031967_populorum.html" target="_blank">Carta encíclica Populorum Progressio, de Paulo VI</a>, 24 (com algumas adaptações).</sup></p>
 
 <!-- oração do dia fim -->
 Apagar depois de colar
