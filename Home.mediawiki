@@ -1,16 +1,14 @@
 od.html 
 
-10/06 https://www.mrclmlt.com.br/od?an
+11/06 https://www.mrclmlt.com.br/od?ao
 
 https://github.com/mrclmlt/site/wiki/05-a-20-de-junho
 
-10/06 II Ter: 
+11/06 II Qua: Salmo 103/104,1-34 (este salmo não aparece na Liturgia das Horas) cântico em Colossenses 1,12-20
 
-Salmo 90/91, Populorum Progressio 24 e cântico em Apocalipse 4,11;5,9-10.12
+Populorum Progressio, 25: Industrialização
 
-Populorum Progressio, 24: O uso dos rendimentos
-
-1. O bem comum às vezes exige a expropriação se certos domínios formam obstáculos à prosperidade coletiva, pelo fato da sua extensão, da sua exploração fraca ou nula, da miséria que daí resulta para as populações ou do prejuízo considerável causado aos interesses do país. Afirmando claramente, o Concílio também lembrou com a mesma clareza que o rendimento disponível não está entregue ao livre capricho humano, e que as especulações egoístas devem ser banidas. Assim, não é admissível que cidadãos com grandes rendimentos, provenientes da atividade e dos recursos nacionais, transfiram uma parte considerável para o estrangeiro, com proveito apenas pessoal, sem se importarem do mal evidente que com isso causam à pátria. 
+1. Necessária ao rendimento econômico e ao progresso humano, a introdução da indústria é ao mesmo tempo, sinal e fator de desenvolvimento. Por meio de uma aplicação tenaz da inteligência e do trabalho, o homem consegue arrancar, pouco a pouco, os segredos à natureza e usar melhor das suas riquezas. Ao mesmo tempo que disciplina os hábitos, desenvolve em si o gosto da investigação e da invenção, o acolhimento do risco prudente, a audácia nas empresas, a iniciativa generosa e o sentido da responsabilidade. 
 
 <pre>
 <!-- começo -->  
