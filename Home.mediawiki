@@ -1,10 +1,14 @@
 od.html 
 
-11/06 https://www.mrclmlt.com.br/od?ao
+12/06 https://www.mrclmlt.com.br/od?ap
 
 https://github.com/mrclmlt/site/wiki/05-a-20-de-junho
 
-11/06 II Qua: Salmo 103/104,1-34 (este salmo não aparece na Liturgia das Horas), hino a s. Barnabé e cântico em Colossenses 1,12-20
+12/06 II Qui: Salmo 126/127 cântico em Apocalipse 11,17-18; 12,10b-12a
+
+Populorum Progressio, 26: Capitalismo liberal
+
+1. Infelizmente, sobre estas novas condições da sociedade, construiu-se um sistema que considerava o lucro como motor essencial do progresso econômico, a concorrência como lei suprema da economia, a propriedade privada dos bens de produção como direito absoluto, sem limite nem obrigações sociais correspondentes. Este liberalismo sem freio conduziu à ditadura denunciada com razão por Pio XI, como geradora do "imperialismo internacional do dinheiro".\[26\] Nunca será demasiado reprovar tais abusos, lembrando mais uma vez, solenemente, que a economia está ao serviço do homem.\[27\] Mas, se é verdade que um certo capitalismo foi a fonte de tantos sofrimentos, injustiças e lutas fratricidas com efeitos ainda duráveis, é contudo sem motivo que se atribuem à industrialização males que são devidos ao nefasto sistema que a acompanhava. Pelo contrário, é necessário reconhecer com toda a justiça o contributo insubstituível da organização do trabalho e do progresso industrial na obra do desenvolvimento. 
 
 <pre>
 <!-- começo -->  
