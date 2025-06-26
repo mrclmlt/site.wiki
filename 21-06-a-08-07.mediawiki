@@ -83,7 +83,7 @@ e para ele. 17 Ele existe antes de todas as coisas, e tudo nele subsiste.
 
 IV qui: 
 
-Salmo 126/127, [encíclica Laborem Exercens](https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_14091981_laborem-exercens.html) 25 (*com algumas modificações*) e cântico em Apocalipse 11,17-18; 12,10b-12a.  
+<code>Salmo 126/127, [encíclica Laborem Exercens](https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_14091981_laborem-exercens.html) 25 (*com algumas modificações*) e cântico em Apocalipse 11,17-18; 12,10b-12a.</code>  
 
 Salmo 126/127
 
