@@ -129,7 +129,7 @@ cântico em Apocalipse 15,3-4
 ==28/06==
 
 IV sáb: 
-Salmo 144/145 (*na Liturgia das Horas este salmo aparece dividido em dois, mas aqui ele vai inteiro*), [encíclica Laborem Exercens](https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_14091981_laborem-exercens.html) 25 (*com algumas modificações*) e cântico em Fillpenses 2,5-11 (*na Liturgia das Horas este cântico começa no v. 6*).  
+<code>Salmo 144/145 (*na Liturgia das Horas este salmo aparece dividido em dois, mas aqui ele vai inteiro*), [encíclica Laborem Exercens](https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_14091981_laborem-exercens.html) 25 (*com algumas modificações*) e cântico em Fillpenses 2,5-11 (*na Liturgia das Horas este cântico começa no v. 6*). </code> 
 
 continuação do número 25. O trabalho como participação na obra do Criador
 
