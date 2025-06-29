@@ -139,7 +139,7 @@ A consciência de participar, mediante o trabalho, na obra da criação constitu
 
 I Seg: 
 
-Salmo 8, [encíclica Laborem Exercens](https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_14091981_laborem-exercens.html) 26 (*com algumas modificações*) e cântico em Efésios 1,3-10.
+<code>Salmo 8, [encíclica Laborem Exercens](https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_14091981_laborem-exercens.html) 26 (*com algumas modificações*) e cântico em Efésios 1,3-10.</code>
  
 26. Cristo, o homem do trabalho
 
